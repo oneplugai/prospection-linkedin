@@ -56,7 +56,7 @@ Télécharge le dossier d'un skill (par exemple `skills/icp-4-parties`), compres
 4. Pour chacun : « Écris la note de connexion », puis « l'InMail », puis « les relances ».
 5. Quand ils répondent : « Trie ces réponses et prépare mes réponses. »
 
-## Le hic, pour être honnête
+## Information Importante
 
 - Sales Navigator est payant, et les noms de ses filtres changent selon la langue et la version : si tu ne trouves pas un filtre, demande à Claude son équivalent.
 - Claude ne voit que ce que tu colles : plus tu lui donnes de contexte réel, meilleurs sont les messages.
