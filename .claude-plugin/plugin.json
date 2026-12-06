@@ -1,0 +1,10 @@
+{
+  "name": "prospection-linkedin",
+  "version": "1.0.0",
+  "description": "11 skills Claude en français pour prospecter avec LinkedIn Sales Navigator : client idéal, filtres et recherche booléenne, signaux, score des prospects, fiches, messages, relances, tri des réponses et suivi. Claude prépare, tu envoies.",
+  "author": { "name": "OnePlugAI", "url": "https://oneplugai.com" },
+  "homepage": "https://oneplugai.com/sales-navigator/",
+  "repository": "https://github.com/oneplugai/prospection-linkedin",
+  "license": "MIT",
+  "keywords": ["linkedin", "sales navigator", "prospection", "b2b", "icp", "outbound"]
+}

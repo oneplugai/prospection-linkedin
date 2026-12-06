@@ -1,0 +1,12 @@
+{
+  "name": "oneplugai-prospection",
+  "owner": { "name": "OnePlugAI" },
+  "metadata": { "description": "Les systèmes Claude gratuits d'OnePlugAI." },
+  "plugins": [
+    {
+      "name": "prospection-linkedin",
+      "source": ".",
+      "description": "11 skills pour prospecter avec LinkedIn Sales Navigator. Claude prépare, tu envoies."
+    }
+  ]
+}
